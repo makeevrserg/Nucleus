@@ -1,0 +1,22 @@
+name: Build Native Libraries (dispatch)
+
+on:
+  push:
+    branches:
+      - release/busy-3.1-patched
+  workflow_dispatch:
+    inputs:
+      platforms:
+        description: Comma-separated subset of linux, macos, windows
+        required: false
+        default: linux,macos,windows
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  natives:
+    uses: ./.github/workflows/build-natives.yaml
+    with:
+      platforms: ${{ inputs.platforms || 'linux,macos,windows' }}
