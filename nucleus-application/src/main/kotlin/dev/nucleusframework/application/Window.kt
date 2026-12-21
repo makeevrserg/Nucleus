@@ -12,6 +12,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.ComposableOpenTarget
 import androidx.compose.ui.ExperimentalComposeUiApi
 import androidx.compose.ui.UiComposable
+import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.painter.Painter
 import androidx.compose.ui.input.key.KeyEvent
 import androidx.compose.ui.unit.DpSize
@@ -33,7 +34,8 @@ import dev.nucleusframework.window.tao.v2.WindowState as NucleusWindowState
  * - macOS: the standard AppKit title bar (title, traffic lights, toolbar
  *   behaviour, native drag and double-click), above the content.
  * - Windows: the Win32 caption and frame — native Snap Layouts, the Alt+Space
- *   system menu, DWM colours following the system.
+ *   system menu, DWM colours following the system (the accent colour on the
+ *   title bar when the user shows it there), unless [captionColor] is set.
  * - Linux: the window manager on X11, KWin's server-side decorations on Plasma
  *   (Wayland or X11), and GTK's own title bar where the compositor draws none
  *   (GNOME on Wayland).
@@ -60,6 +62,11 @@ import dev.nucleusframework.window.tao.v2.WindowState as NucleusWindowState
  *
  * [minimumSize] sets the minimum window size on the v1 overloads (the v2
  * overloads already have `minSize` / `maxSize`).
+ *
+ * [captionColor] replaces the system's title bar colour on Windows 11, with
+ * [Color.Unspecified] keeping the system's. Windows 10, macOS and Linux ignore it.
+ * The title text stays light or dark with the window background, so pick a
+ * caption colour that suits it.
  *
  * New parameters are appended right before [onPreviewKeyEvent] rather than
  * grouped with [resizable], so existing positional call sites keep their
@@ -96,6 +103,7 @@ public fun NucleusApplicationScope.Window(
     minimumSize: DpSize? = null,
     onPreviewKeyEvent: (KeyEvent) -> Boolean = { false },
     onKeyEvent: (KeyEvent) -> Boolean = { false },
+    captionColor: Color = Color.Unspecified,
     content: @Composable @UiComposable NucleusDecoratedWindowScope.() -> Unit,
 ) {
     when (this) {
@@ -127,17 +135,18 @@ public fun NucleusApplicationScope.Window(
                 onPreviewKeyEvent = onPreviewKeyEvent,
                 onKeyEvent = onKeyEvent,
                 systemDecorations = true,
+                captionColor = captionColor,
                 content = content,
             )
     }
 }
 
 /**
- * The signature before `minimizable`, `maximizable`, `nativeContextMenu` and
- * `minimumSize`, kept for binaries compiled against it.
+ * The signature before `minimizable`, `maximizable`, `nativeContextMenu`,
+ * `minimumSize` and `captionColor`, kept for binaries compiled against it.
  */
 @Deprecated(
-    "Use the overload with minimizable, maximizable, nativeContextMenu and minimumSize.",
+    "Use the overload with minimizable, maximizable, nativeContextMenu, minimumSize and captionColor.",
     level = DeprecationLevel.HIDDEN,
 )
 @Suppress("FunctionNaming", "LongParameterList")
@@ -177,6 +186,7 @@ public fun NucleusApplicationScope.Window(
         minimumSize = null,
         onPreviewKeyEvent = onPreviewKeyEvent,
         onKeyEvent = onKeyEvent,
+        captionColor = Color.Unspecified,
         content = content,
     )
 }
@@ -208,6 +218,7 @@ public fun Window(
     minimumSize: DpSize? = null,
     onPreviewKeyEvent: (KeyEvent) -> Boolean = { false },
     onKeyEvent: (KeyEvent) -> Boolean = { false },
+    captionColor: Color = Color.Unspecified,
     content: @Composable @UiComposable NucleusDecoratedWindowScope.() -> Unit,
 ) {
     LocalNucleusApplicationScope.current.Window(
@@ -228,16 +239,17 @@ public fun Window(
         minimumSize = minimumSize,
         onPreviewKeyEvent = onPreviewKeyEvent,
         onKeyEvent = onKeyEvent,
+        captionColor = captionColor,
         content = content,
     )
 }
 
 /**
- * The signature before `minimizable`, `maximizable`, `nativeContextMenu` and
- * `minimumSize`, kept for binaries compiled against it.
+ * The signature before `minimizable`, `maximizable`, `nativeContextMenu`,
+ * `minimumSize` and `captionColor`, kept for binaries compiled against it.
  */
 @Deprecated(
-    "Use the overload with minimizable, maximizable, nativeContextMenu and minimumSize.",
+    "Use the overload with minimizable, maximizable, nativeContextMenu, minimumSize and captionColor.",
     level = DeprecationLevel.HIDDEN,
 )
 @Suppress("FunctionNaming", "LongParameterList")
@@ -277,6 +289,7 @@ public fun Window(
         minimumSize = null,
         onPreviewKeyEvent = onPreviewKeyEvent,
         onKeyEvent = onKeyEvent,
+        captionColor = Color.Unspecified,
         content = content,
     )
 }
@@ -308,6 +321,7 @@ public fun NucleusApplicationScope.Window(
     nativeContextMenu: Boolean = false,
     onPreviewKeyEvent: (KeyEvent) -> Boolean = { false },
     onKeyEvent: (KeyEvent) -> Boolean = { false },
+    captionColor: Color = Color.Unspecified,
     content: @Composable NucleusDecoratedWindowScope.() -> Unit,
 ) {
     when (this) {
@@ -340,17 +354,18 @@ public fun NucleusApplicationScope.Window(
                 onPreviewKeyEvent = onPreviewKeyEvent,
                 onKeyEvent = onKeyEvent,
                 systemDecorations = true,
+                captionColor = captionColor,
                 content = content,
             )
     }
 }
 
 /**
- * The signature before `minimizable`, `maximizable` and `nativeContextMenu`,
- * kept for binaries compiled against it.
+ * The signature before `minimizable`, `maximizable`, `nativeContextMenu` and
+ * `captionColor`, kept for binaries compiled against it.
  */
 @Deprecated(
-    "Use the overload with minimizable, maximizable and nativeContextMenu.",
+    "Use the overload with minimizable, maximizable, nativeContextMenu and captionColor.",
     level = DeprecationLevel.HIDDEN,
 )
 @ExperimentalComposeUiApi
@@ -393,6 +408,7 @@ public fun NucleusApplicationScope.Window(
         nativeContextMenu = false,
         onPreviewKeyEvent = onPreviewKeyEvent,
         onKeyEvent = onKeyEvent,
+        captionColor = Color.Unspecified,
         content = content,
     )
 }
@@ -420,6 +436,7 @@ public fun Window(
     nativeContextMenu: Boolean = false,
     onPreviewKeyEvent: (KeyEvent) -> Boolean = { false },
     onKeyEvent: (KeyEvent) -> Boolean = { false },
+    captionColor: Color = Color.Unspecified,
     content: @Composable NucleusDecoratedWindowScope.() -> Unit,
 ) {
     LocalNucleusApplicationScope.current.Window(
@@ -441,16 +458,17 @@ public fun Window(
         nativeContextMenu = nativeContextMenu,
         onPreviewKeyEvent = onPreviewKeyEvent,
         onKeyEvent = onKeyEvent,
+        captionColor = captionColor,
         content = content,
     )
 }
 
 /**
- * The signature before `minimizable`, `maximizable` and `nativeContextMenu`,
- * kept for binaries compiled against it.
+ * The signature before `minimizable`, `maximizable`, `nativeContextMenu` and
+ * `captionColor`, kept for binaries compiled against it.
  */
 @Deprecated(
-    "Use the overload with minimizable, maximizable and nativeContextMenu.",
+    "Use the overload with minimizable, maximizable, nativeContextMenu and captionColor.",
     level = DeprecationLevel.HIDDEN,
 )
 @ExperimentalComposeUiApi
@@ -493,6 +511,7 @@ public fun Window(
         nativeContextMenu = false,
         onPreviewKeyEvent = onPreviewKeyEvent,
         onKeyEvent = onKeyEvent,
+        captionColor = Color.Unspecified,
         content = content,
     )
 }
