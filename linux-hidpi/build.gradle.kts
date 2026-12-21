@@ -39,7 +39,7 @@ nucleusNative {
 }
 
 mavenPublishing {
-    coordinates("dev.nucleusframework", "nucleus.linux-hidpi", publishVersion)
+    coordinates("ru.astrainteractive.nucleus", "nucleus.linux-hidpi", publishVersion)
 
     pom {
         name.set("Nucleus Linux HiDPI")

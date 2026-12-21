@@ -54,7 +54,7 @@ tasks.named<Javadoc>("javadoc") {
 mavenPublishing {
     configure(KotlinJvm(javadocJar = JavadocJar.Empty(), sourcesJar = true))
 
-    coordinates("dev.nucleusframework", "nucleus.graalvm-runtime", publishVersion)
+    coordinates("ru.astrainteractive.nucleus", "nucleus.graalvm-runtime", publishVersion)
 
     pom {
         name.set("Nucleus GraalVM Runtime")

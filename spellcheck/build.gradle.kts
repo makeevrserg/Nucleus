@@ -39,7 +39,7 @@ nucleusNative {
 }
 
 mavenPublishing {
-    coordinates("dev.nucleusframework", "nucleus.spellcheck", publishVersion)
+    coordinates("ru.astrainteractive.nucleus", "nucleus.spellcheck", publishVersion)
 
     pom {
         name.set("Nucleus Spellcheck")

@@ -40,7 +40,7 @@ nucleusNative {
 }
 
 mavenPublishing {
-    coordinates("dev.nucleusframework", "nucleus.menu-macos", publishVersion)
+    coordinates("ru.astrainteractive.nucleus", "nucleus.menu-macos", publishVersion)
 
     pom {
         name.set("Nucleus Menu macOS")

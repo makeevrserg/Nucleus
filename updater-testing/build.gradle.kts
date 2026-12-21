@@ -30,7 +30,7 @@ kotlin {
 }
 
 mavenPublishing {
-    coordinates("dev.nucleusframework", "nucleus.updater-testing", publishVersion)
+    coordinates("ru.astrainteractive.nucleus", "nucleus.updater-testing", publishVersion)
 
     pom {
         name.set("Nucleus Updater Testing")

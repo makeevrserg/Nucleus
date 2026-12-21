@@ -28,7 +28,7 @@ kotlin {
 }
 
 mavenPublishing {
-    coordinates("dev.nucleusframework", "nucleus.graalvm-annotations", publishVersion)
+    coordinates("ru.astrainteractive.nucleus", "nucleus.graalvm-annotations", publishVersion)
 
     pom {
         name.set("Nucleus GraalVM Annotations")

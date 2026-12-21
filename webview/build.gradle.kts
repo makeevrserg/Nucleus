@@ -145,7 +145,7 @@ tasks.named<Jar>("jvmJar") {
 }
 
 mavenPublishing {
-    coordinates("dev.nucleusframework", "nucleus.webview", publishVersion)
+    coordinates("ru.astrainteractive.nucleus", "nucleus.webview", publishVersion)
 
     pom {
         name.set("Nucleus WebView")

@@ -121,7 +121,7 @@ nucleusNative {
 }
 
 mavenPublishing {
-    coordinates("dev.nucleusframework", "nucleus.secure-storage", publishVersion)
+    coordinates("ru.astrainteractive.nucleus", "nucleus.secure-storage", publishVersion)
 
     pom {
         name.set("Nucleus Secure Storage")

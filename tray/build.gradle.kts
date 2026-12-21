@@ -87,7 +87,7 @@ nucleusNative {
 }
 
 mavenPublishing {
-    coordinates("dev.nucleusframework", "nucleus.tray", publishVersion)
+    coordinates("ru.astrainteractive.nucleus", "nucleus.tray", publishVersion)
 
     pom {
         name.set("Nucleus Tray")

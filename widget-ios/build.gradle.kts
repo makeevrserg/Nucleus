@@ -43,7 +43,7 @@ kotlin {
 }
 
 mavenPublishing {
-    coordinates("dev.nucleusframework", "nucleus.widget-ios", publishVersion)
+    coordinates("ru.astrainteractive.nucleus", "nucleus.widget-ios", publishVersion)
 
     pom {
         name.set("Nucleus Widget iOS")

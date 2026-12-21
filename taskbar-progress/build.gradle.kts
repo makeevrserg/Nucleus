@@ -36,7 +36,7 @@ nucleusNative {
 }
 
 mavenPublishing {
-    coordinates("dev.nucleusframework", "nucleus.taskbar-progress", publishVersion)
+    coordinates("ru.astrainteractive.nucleus", "nucleus.taskbar-progress", publishVersion)
 
     pom {
         name.set("Nucleus Taskbar Progress")

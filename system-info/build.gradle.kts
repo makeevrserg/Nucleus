@@ -39,7 +39,7 @@ nucleusNative {
 }
 
 mavenPublishing {
-    coordinates("dev.nucleusframework", "nucleus.system-info", publishVersion)
+    coordinates("ru.astrainteractive.nucleus", "nucleus.system-info", publishVersion)
 
     pom {
         name.set("Nucleus System Info")

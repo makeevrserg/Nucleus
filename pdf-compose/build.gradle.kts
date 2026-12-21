@@ -132,7 +132,7 @@ tasks
     }.configureEach { enabled = false }
 
 mavenPublishing {
-    coordinates("dev.nucleusframework", "nucleus.pdf-compose", publishVersion)
+    coordinates("ru.astrainteractive.nucleus", "nucleus.pdf-compose", publishVersion)
 
     pom {
         name.set("Nucleus PDF Compose")

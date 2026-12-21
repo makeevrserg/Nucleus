@@ -42,7 +42,7 @@ nucleusNative {
 }
 
 mavenPublishing {
-    coordinates("dev.nucleusframework", "nucleus.screen-capture", publishVersion)
+    coordinates("ru.astrainteractive.nucleus", "nucleus.screen-capture", publishVersion)
 
     pom {
         name.set("Nucleus Screen Capture")

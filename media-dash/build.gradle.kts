@@ -70,7 +70,7 @@ kotlin {
 }
 
 mavenPublishing {
-    coordinates("dev.nucleusframework", "nucleus.media-dash", publishVersion)
+    coordinates("ru.astrainteractive.nucleus", "nucleus.media-dash", publishVersion)
 
     pom {
         name.set("Nucleus Media DASH")

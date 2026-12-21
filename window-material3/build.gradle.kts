@@ -41,7 +41,7 @@ kotlin {
 }
 
 mavenPublishing {
-    coordinates("dev.nucleusframework", "nucleus.window-material3", publishVersion)
+    coordinates("ru.astrainteractive.nucleus", "nucleus.window-material3", publishVersion)
 
     pom {
         name.set("Nucleus Material Decorated Window")

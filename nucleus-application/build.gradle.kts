@@ -157,7 +157,7 @@ tasks.register<JavaExec>("systemThemeE2E") {
 }
 
 mavenPublishing {
-    coordinates("dev.nucleusframework", "nucleus.nucleus-application", publishVersion)
+    coordinates("ru.astrainteractive.nucleus", "nucleus.nucleus-application", publishVersion)
 
     pom {
         name.set("Nucleus Application")

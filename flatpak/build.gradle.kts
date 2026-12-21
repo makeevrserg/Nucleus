@@ -40,7 +40,7 @@ nucleusNative {
 }
 
 mavenPublishing {
-    coordinates("dev.nucleusframework", "nucleus.flatpak", publishVersion)
+    coordinates("ru.astrainteractive.nucleus", "nucleus.flatpak", publishVersion)
 
     pom {
         name.set("Nucleus Flatpak")

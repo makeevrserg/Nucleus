@@ -466,7 +466,7 @@ tasks.register<JavaExec>("taoWatchdogSmoke") {
 // ── Maven publication ──────────────────────────────────────────────────────
 
 mavenPublishing {
-    coordinates("dev.nucleusframework", "nucleus.window-runtime", publishVersion)
+    coordinates("ru.astrainteractive.nucleus", "nucleus.window-runtime", publishVersion)
 
     pom {
         name.set("Nucleus Decorated Window Tao")

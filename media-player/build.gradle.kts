@@ -159,7 +159,7 @@ tasks.named<Test>("jvmTest") {
 }
 
 mavenPublishing {
-    coordinates("dev.nucleusframework", "nucleus.media-player", publishVersion)
+    coordinates("ru.astrainteractive.nucleus", "nucleus.media-player", publishVersion)
 
     pom {
         name.set("Nucleus Media Player")

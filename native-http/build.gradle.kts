@@ -29,7 +29,7 @@ kotlin {
 }
 
 mavenPublishing {
-    coordinates("dev.nucleusframework", "nucleus.native-http", publishVersion)
+    coordinates("ru.astrainteractive.nucleus", "nucleus.native-http", publishVersion)
 
     pom {
         name.set("Nucleus Native HTTP")

@@ -70,7 +70,7 @@ kotlin {
 }
 
 mavenPublishing {
-    coordinates("dev.nucleusframework", "nucleus.media-hls", publishVersion)
+    coordinates("ru.astrainteractive.nucleus", "nucleus.media-hls", publishVersion)
 
     pom {
         name.set("Nucleus Media HLS")

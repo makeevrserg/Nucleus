@@ -47,7 +47,7 @@ nucleusNative {
 }
 
 mavenPublishing {
-    coordinates("dev.nucleusframework", "nucleus.darkmode-detector", publishVersion)
+    coordinates("ru.astrainteractive.nucleus", "nucleus.darkmode-detector", publishVersion)
 
     pom {
         name.set("Nucleus Dark Mode Detector")

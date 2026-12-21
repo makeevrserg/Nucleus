@@ -39,7 +39,7 @@ kotlin {
 }
 
 mavenPublishing {
-    coordinates("dev.nucleusframework", "nucleus.taskbar-progress-tao", publishVersion)
+    coordinates("ru.astrainteractive.nucleus", "nucleus.taskbar-progress-tao", publishVersion)
 
     pom {
         name.set("Nucleus Taskbar Progress (Tao)")

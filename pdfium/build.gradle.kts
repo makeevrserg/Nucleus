@@ -228,7 +228,7 @@ tasks.named<Jar>("jvmJar") {
 }
 
 mavenPublishing {
-    coordinates("dev.nucleusframework", "nucleus.pdfium", publishVersion)
+    coordinates("ru.astrainteractive.nucleus", "nucleus.pdfium", publishVersion)
 
     pom {
         name.set("Nucleus PDFium")

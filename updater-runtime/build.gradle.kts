@@ -61,7 +61,7 @@ tasks.register<JavaExec>("dumpLinuxAppImageUpdateScript") {
 }
 
 mavenPublishing {
-    coordinates("dev.nucleusframework", "nucleus.updater-runtime", publishVersion)
+    coordinates("ru.astrainteractive.nucleus", "nucleus.updater-runtime", publishVersion)
 
     pom {
         name.set("Nucleus Updater Runtime")

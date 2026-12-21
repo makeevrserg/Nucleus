@@ -56,7 +56,7 @@ tasks.withType<Test>().configureEach {
 }
 
 mavenPublishing {
-    coordinates("dev.nucleusframework", "nucleus.window-jewel", publishVersion)
+    coordinates("ru.astrainteractive.nucleus", "nucleus.window-jewel", publishVersion)
 
     pom {
         name.set("Nucleus Jewel Decorated Window")

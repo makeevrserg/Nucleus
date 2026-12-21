@@ -42,7 +42,7 @@ nucleusNative {
 }
 
 mavenPublishing {
-    coordinates("dev.nucleusframework", "nucleus.scheduler", publishVersion)
+    coordinates("ru.astrainteractive.nucleus", "nucleus.scheduler", publishVersion)
 
     pom {
         name.set("Nucleus Scheduler")

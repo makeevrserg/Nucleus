@@ -79,7 +79,7 @@ tasks.named<Jar>("jvmJar") {
 }
 
 mavenPublishing {
-    coordinates("dev.nucleusframework", "nucleus.authentication", publishVersion)
+    coordinates("ru.astrainteractive.nucleus", "nucleus.authentication", publishVersion)
 
     pom {
         name.set("Nucleus Authentication")

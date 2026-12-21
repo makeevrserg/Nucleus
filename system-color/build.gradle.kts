@@ -47,7 +47,7 @@ nucleusNative {
 }
 
 mavenPublishing {
-    coordinates("dev.nucleusframework", "nucleus.system-color", publishVersion)
+    coordinates("ru.astrainteractive.nucleus", "nucleus.system-color", publishVersion)
 
     pom {
         name.set("Nucleus System Color")

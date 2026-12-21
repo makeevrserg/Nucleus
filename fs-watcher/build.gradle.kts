@@ -80,7 +80,7 @@ tasks.configureEach {
 }
 
 mavenPublishing {
-    coordinates("dev.nucleusframework", "nucleus.fs-watcher", publishVersion)
+    coordinates("ru.astrainteractive.nucleus", "nucleus.fs-watcher", publishVersion)
 
     pom {
         name.set("Nucleus FS Watcher")

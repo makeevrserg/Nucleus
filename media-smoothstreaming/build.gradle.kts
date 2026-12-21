@@ -69,7 +69,7 @@ kotlin {
 }
 
 mavenPublishing {
-    coordinates("dev.nucleusframework", "nucleus.media-smoothstreaming", publishVersion)
+    coordinates("ru.astrainteractive.nucleus", "nucleus.media-smoothstreaming", publishVersion)
 
     pom {
         name.set("Nucleus Media Smooth Streaming")

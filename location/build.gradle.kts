@@ -76,7 +76,7 @@ nucleusNative {
 }
 
 mavenPublishing {
-    coordinates("dev.nucleusframework", "nucleus.location", publishVersion)
+    coordinates("ru.astrainteractive.nucleus", "nucleus.location", publishVersion)
 
     pom {
         name.set("Nucleus Location")

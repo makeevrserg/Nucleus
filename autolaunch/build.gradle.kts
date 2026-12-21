@@ -44,7 +44,7 @@ nucleusNative {
 }
 
 mavenPublishing {
-    coordinates("dev.nucleusframework", "nucleus.autolaunch", publishVersion)
+    coordinates("ru.astrainteractive.nucleus", "nucleus.autolaunch", publishVersion)
 
     pom {
         name.set("Nucleus Autolaunch")

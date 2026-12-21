@@ -35,7 +35,7 @@ nucleusNative {
 }
 
 mavenPublishing {
-    coordinates("dev.nucleusframework", "nucleus.native-ssl", publishVersion)
+    coordinates("ru.astrainteractive.nucleus", "nucleus.native-ssl", publishVersion)
 
     pom {
         name.set("Nucleus Native SSL")

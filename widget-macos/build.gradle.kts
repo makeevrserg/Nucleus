@@ -51,7 +51,7 @@ tasks.named("buildNativeMacOs") {
 }
 
 mavenPublishing {
-    coordinates("dev.nucleusframework", "nucleus.widget-macos", publishVersion)
+    coordinates("ru.astrainteractive.nucleus", "nucleus.widget-macos", publishVersion)
 
     pom {
         name.set("Nucleus Widget macOS")

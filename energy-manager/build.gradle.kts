@@ -37,7 +37,7 @@ nucleusNative {
 }
 
 mavenPublishing {
-    coordinates("dev.nucleusframework", "nucleus.energy-manager", publishVersion)
+    coordinates("ru.astrainteractive.nucleus", "nucleus.energy-manager", publishVersion)
 
     pom {
         name.set("Nucleus Energy Manager")

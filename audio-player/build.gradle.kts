@@ -70,7 +70,7 @@ tasks
     }.configureEach { enabled = false }
 
 mavenPublishing {
-    coordinates("dev.nucleusframework", "nucleus.audio-player", publishVersion)
+    coordinates("ru.astrainteractive.nucleus", "nucleus.audio-player", publishVersion)
 
     pom {
         name.set("Nucleus Audio Player")

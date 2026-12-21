@@ -35,7 +35,7 @@ kotlin {
 }
 
 mavenPublishing {
-    coordinates("dev.nucleusframework", "nucleus.notification-common", publishVersion)
+    coordinates("ru.astrainteractive.nucleus", "nucleus.notification-common", publishVersion)
 
     pom {
         name.set("Nucleus Notification Common")

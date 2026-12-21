@@ -132,7 +132,7 @@ tasks.named<Jar>("jvmJar") {
 }
 
 mavenPublishing {
-    coordinates("dev.nucleusframework", "nucleus.media-engine", publishVersion)
+    coordinates("ru.astrainteractive.nucleus", "nucleus.media-engine", publishVersion)
 
     pom {
         name.set("Nucleus Media Engine")

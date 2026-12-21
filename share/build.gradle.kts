@@ -93,7 +93,7 @@ tasks.named<Jar>("jvmJar") {
 }
 
 mavenPublishing {
-    coordinates("dev.nucleusframework", "nucleus.share", publishVersion)
+    coordinates("ru.astrainteractive.nucleus", "nucleus.share", publishVersion)
 
     pom {
         name.set("Nucleus Share")

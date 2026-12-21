@@ -38,7 +38,7 @@ nucleusNative {
 }
 
 mavenPublishing {
-    coordinates("dev.nucleusframework", "nucleus.native-proxy", publishVersion)
+    coordinates("ru.astrainteractive.nucleus", "nucleus.native-proxy", publishVersion)
 
     pom {
         name.set("Nucleus Native Proxy")

@@ -36,7 +36,7 @@ nucleusNative {
 }
 
 mavenPublishing {
-    coordinates("dev.nucleusframework", "nucleus.launcher-macos", publishVersion)
+    coordinates("ru.astrainteractive.nucleus", "nucleus.launcher-macos", publishVersion)
 
     pom {
         name.set("Nucleus Launcher macOS")

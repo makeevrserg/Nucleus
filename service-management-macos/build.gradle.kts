@@ -36,7 +36,7 @@ nucleusNative {
 }
 
 mavenPublishing {
-    coordinates("dev.nucleusframework", "nucleus.service-management-macos", publishVersion)
+    coordinates("ru.astrainteractive.nucleus", "nucleus.service-management-macos", publishVersion)
 
     pom {
         name.set("Nucleus Service Management macOS")

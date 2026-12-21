@@ -64,7 +64,7 @@ tasks.test {
 }
 
 mavenPublishing {
-    coordinates("dev.nucleusframework", "nucleus.tray-app", publishVersion)
+    coordinates("ru.astrainteractive.nucleus", "nucleus.tray-app", publishVersion)
 
     pom {
         name.set("Nucleus Tray App")

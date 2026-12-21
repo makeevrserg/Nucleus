@@ -36,7 +36,7 @@ nucleusNative {
 }
 
 mavenPublishing {
-    coordinates("dev.nucleusframework", "nucleus.notification-macos", publishVersion)
+    coordinates("ru.astrainteractive.nucleus", "nucleus.notification-macos", publishVersion)
 
     pom {
         name.set("Nucleus Notification macOS")

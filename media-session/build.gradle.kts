@@ -75,7 +75,7 @@ kotlin {
 }
 
 mavenPublishing {
-    coordinates("dev.nucleusframework", "nucleus.media-session", publishVersion)
+    coordinates("ru.astrainteractive.nucleus", "nucleus.media-session", publishVersion)
 
     pom {
         name.set("Nucleus Media Session")

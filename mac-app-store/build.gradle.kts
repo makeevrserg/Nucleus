@@ -51,7 +51,7 @@ tasks.register("e2eClasspath") {
 }
 
 mavenPublishing {
-    coordinates("dev.nucleusframework", "nucleus.mac-app-store", publishVersion)
+    coordinates("ru.astrainteractive.nucleus", "nucleus.mac-app-store", publishVersion)
 
     pom {
         name.set("Nucleus Mac App Store")

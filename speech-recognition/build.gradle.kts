@@ -80,7 +80,7 @@ tasks.named<Test>("jvmTest") {
 }
 
 mavenPublishing {
-    coordinates("dev.nucleusframework", "nucleus.speech-recognition", publishVersion)
+    coordinates("ru.astrainteractive.nucleus", "nucleus.speech-recognition", publishVersion)
 
     pom {
         name.set("Nucleus Speech Recognition")

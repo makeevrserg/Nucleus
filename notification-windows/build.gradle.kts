@@ -36,7 +36,7 @@ nucleusNative {
 }
 
 mavenPublishing {
-    coordinates("dev.nucleusframework", "nucleus.notification-windows", publishVersion)
+    coordinates("ru.astrainteractive.nucleus", "nucleus.notification-windows", publishVersion)
 
     pom {
         name.set("Nucleus Notification Windows")

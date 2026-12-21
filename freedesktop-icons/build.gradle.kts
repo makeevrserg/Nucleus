@@ -24,7 +24,7 @@ kotlin {
 }
 
 mavenPublishing {
-    coordinates("dev.nucleusframework", "nucleus.freedesktop-icons", publishVersion)
+    coordinates("ru.astrainteractive.nucleus", "nucleus.freedesktop-icons", publishVersion)
 
     pom {
         name.set("Nucleus Freedesktop Icons")

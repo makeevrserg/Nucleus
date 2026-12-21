@@ -42,7 +42,7 @@ nucleusNative {
 }
 
 mavenPublishing {
-    coordinates("dev.nucleusframework", "nucleus.widget-windows", publishVersion)
+    coordinates("ru.astrainteractive.nucleus", "nucleus.widget-windows", publishVersion)
 
     pom {
         name.set("Nucleus Widget Windows")

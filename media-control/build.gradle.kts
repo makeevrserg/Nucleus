@@ -40,7 +40,7 @@ nucleusNative {
 }
 
 mavenPublishing {
-    coordinates("dev.nucleusframework", "nucleus.media-control", publishVersion)
+    coordinates("ru.astrainteractive.nucleus", "nucleus.media-control", publishVersion)
 
     pom {
         name.set("Nucleus Media Control")

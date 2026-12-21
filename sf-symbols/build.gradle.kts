@@ -24,7 +24,7 @@ kotlin {
 }
 
 mavenPublishing {
-    coordinates("dev.nucleusframework", "nucleus.sf-symbols", publishVersion)
+    coordinates("ru.astrainteractive.nucleus", "nucleus.sf-symbols", publishVersion)
 
     pom {
         name.set("Nucleus SF Symbols")

@@ -31,7 +31,7 @@ kotlin {
 }
 
 mavenPublishing {
-    coordinates("dev.nucleusframework", "nucleus.core-runtime", publishVersion)
+    coordinates("ru.astrainteractive.nucleus", "nucleus.core-runtime", publishVersion)
 
     pom {
         name.set("Nucleus Core Runtime")

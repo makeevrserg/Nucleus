@@ -51,7 +51,7 @@ tasks.named<Jar>("jar") {
 }
 
 mavenPublishing {
-    coordinates("dev.nucleusframework", "nucleus.microsoft-store", publishVersion)
+    coordinates("ru.astrainteractive.nucleus", "nucleus.microsoft-store", publishVersion)
 
     pom {
         name.set("Nucleus In-App Purchase")

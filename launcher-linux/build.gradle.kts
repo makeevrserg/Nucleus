@@ -37,7 +37,7 @@ nucleusNative {
 }
 
 mavenPublishing {
-    coordinates("dev.nucleusframework", "nucleus.launcher-linux", publishVersion)
+    coordinates("ru.astrainteractive.nucleus", "nucleus.launcher-linux", publishVersion)
 
     pom {
         name.set("Nucleus Launcher Linux")

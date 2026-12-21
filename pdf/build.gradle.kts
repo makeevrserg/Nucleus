@@ -298,7 +298,7 @@ tasks.named<Test>("jvmTest") {
 }
 
 mavenPublishing {
-    coordinates("dev.nucleusframework", "nucleus.pdf", publishVersion)
+    coordinates("ru.astrainteractive.nucleus", "nucleus.pdf", publishVersion)
 
     pom {
         name.set("Nucleus PDF")

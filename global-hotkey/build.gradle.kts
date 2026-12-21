@@ -63,7 +63,7 @@ nucleusNative {
 }
 
 mavenPublishing {
-    coordinates("dev.nucleusframework", "nucleus.global-hotkey", publishVersion)
+    coordinates("ru.astrainteractive.nucleus", "nucleus.global-hotkey", publishVersion)
 
     pom {
         name.set("Nucleus Global Hotkey")
